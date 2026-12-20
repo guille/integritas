@@ -4,7 +4,7 @@ use globset::GlobSet;
 use std::fs;
 use std::os::unix::io::AsRawFd;
 use std::path::{Path, PathBuf};
-use walkdir::DirEntryExt;
+use walkdir::os::unix::DirEntryExt;
 
 /// Hint to the kernel that we'll read this file sequentially.
 /// Call before reading.
